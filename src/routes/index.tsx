@@ -50,7 +50,7 @@ function Index() {
     try { const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } }); setCameraStream(stream); setFeedback('QR тану қызметі әлі қосылмаған.'); }
     catch { setFeedback('Камераға рұқсат беріңіз немесе басқа құрылғыны қолданыңыз.'); }
   }
-  return <main className="phone-stage"><div className="qadam-phone">
+  return <main className="app-stage"><div className="qadam-app">
     <img className="city-backdrop" src={cityAsset.url} alt="Ғарыш аясындағы футуристік қала" /><div className="city-scrim" />
     <div className="status-bar"><span>9:41</span><div className="status-icons"><Signal /><Wifi /><BatteryFull /></div></div>
     <header className="app-header"><Brand /><div className="header-actions"><Button variant="glass" className="profile-button" onClick={() => openPanel('profile')}><UserRound />Профиль</Button><Button variant="ghost" className="bell-button" size="icon" aria-label="Хабарламалар" onClick={() => openPanel('notifications')}><Bell /></Button></div></header>

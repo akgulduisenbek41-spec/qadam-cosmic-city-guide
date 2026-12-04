@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep the MapLibre renderer in a lazy client-only module; browser WebGL must never execute during SSR.
+- Keep city map coordinates and mode settings in a browser-safe data module so rendering and tests share the same values.
+- Treat map incidents, weather, transport and rewards as clearly labeled previews until real services are connected; never imply a draft has been submitted.
+- Keep all QADAM visual styling and colors in the global semantic design system; use shared Button variants for controls.
